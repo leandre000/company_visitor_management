@@ -96,23 +96,6 @@ The **Company Visitor Management System** is a web-based application built with 
      ```
    - **Health Check**: `GET /health`
 
-## 📂 Project Structure
-```
-company-visitor-management/
-├── config/
-│   ├── db.php              # Database configuration ⚙️
-├── css/                    # Stylesheets (Bootstrap, custom CSS) 🎨
-├── js/                     # JavaScript (jQuery, Webcam.js) 🛠️
-├── uploads/                # Visitor photos storage 📸
-├── src/
-│   ├── controllers/        # Request handling logic ⚙️
-│   ├── models/             # Database models (Visitor, Department) 📋
-│   ├── views/              # UI templates (PHP/HTML) 📄
-├── database/
-│   ├── cvms_db.sql         # Database schema 🗄️
-├── index.php               # Entry point 🌐
-├── README.md               # This file 📄
-├── composer.json           # PHP dependencies (optional) 📦
 ```
 
 ## 🤝 Contributing
